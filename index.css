@@ -1,0 +1,58 @@
+.CalculatorWrapper{
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    
+}
+.Calculator{
+ color: black;
+ height: max-content;
+ width: max-content;
+ background-color: aqua;
+ border-radius: 10%;
+ padding-top: 5%;
+}
+button{
+    height: 5rem;
+    width: 5rem;
+    background-color: black;
+    color: white;
+    font-size: larger;
+    border-radius: 20%;
+    cursor: pointer;
+}
+.buttons{
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 8px;
+    
+    padding: 2rem;
+}
+.buttons > #AC{
+    width: 100%;
+    grid-column: 1/3;
+}
+.buttons > #equal{
+    width: 100%;
+    grid-column: span 2;
+}
+.display{
+    background-color: black;
+    color: white;
+    height: 6rem;
+    border-radius: 10px;
+    box-sizing: border-box;
+    margin: 0pc 2pc;
+}
+.Text_Area{
+    box-sizing: border-box;
+    margin: 0 1rem;
+    text-align: right;
+    vertical-align: middle;
+   display: flex;
+    align-items: center;     /* Vertically center */
+    justify-content: flex-end; /* Horizontally align right */
+    height: 6rem;
+    font-size: 3rem;
+}
